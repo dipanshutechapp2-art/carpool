@@ -1,0 +1,2 @@
+/Users/apple/Downloads/carpool-9June/android/app/.cxx/Debug/3px4k5q2/x86/CMakeFiles/edit_cache.dir
+/Users/apple/Downloads/carpool-9June/android/app/.cxx/Debug/3px4k5q2/x86/CMakeFiles/rebuild_cache.dir

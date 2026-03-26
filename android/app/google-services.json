@@ -1,0 +1,167 @@
+{
+  "project_info": {
+    "project_number": "49417018140",
+    "firebase_url": "https://carpooling-59fed-default-rtdb.firebaseio.com",
+    "project_id": "carpooling-59fed",
+    "storage_bucket": "carpooling-59fed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49417018140:android:f2c094a33588cb6cb2b8d9",
+        "android_client_info": {
+          "package_name": "com.example.carpoolapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49417018140-a3vdaht5v4qoa2b8mvb7n1oua5avnuds.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.carpoolapp",
+            "certificate_hash": "5ed699f29268ad6d47dd7bd4623ec826fa9c2838"
+          }
+        },
+        {
+          "client_id": "49417018140-r1s2vi7h5ginmrl2a66ilgohsttb2j0s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.carpoolapp",
+            "certificate_hash": "f340e3579ab79024ef09803f1e07dc93c01db217"
+          }
+        },
+        {
+          "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACdOcR6XcpZNaWfntu2U8drWrvD8mt7Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "49417018140-de47k08a5jpt2norbvp2jjj7jpp3pn9j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hailride.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49417018140:android:95c1ee98229b9dc3b2b8d9",
+        "android_client_info": {
+          "package_name": "com.hailride.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49417018140-gf2rbdqn0jsfi2kto1l62hj5m8la7jd4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hailride.app",
+            "certificate_hash": "5ed699f29268ad6d47dd7bd4623ec826fa9c2838"
+          }
+        },
+        {
+          "client_id": "49417018140-gi5ro071qeljvsklavcnpl7e7dq3lmsf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hailride.app",
+            "certificate_hash": "f340e3579ab79024ef09803f1e07dc93c01db217"
+          }
+        },
+        {
+          "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACdOcR6XcpZNaWfntu2U8drWrvD8mt7Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "49417018140-de47k08a5jpt2norbvp2jjj7jpp3pn9j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hailride.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49417018140:android:41a710b7aa9d3a2fb2b8d9",
+        "android_client_info": {
+          "package_name": "com.poolmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49417018140-kv7rpds715atqqmmt8r669ebnhc12lms.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolmate",
+            "certificate_hash": "5ed699f29268ad6d47dd7bd4623ec826fa9c2838"
+          }
+        },
+        {
+          "client_id": "49417018140-qqmn09pvmguht06tahjtjep5mcqdf4bi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolmate",
+            "certificate_hash": "f340e3579ab79024ef09803f1e07dc93c01db217"
+          }
+        },
+        {
+          "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACdOcR6XcpZNaWfntu2U8drWrvD8mt7Yk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49417018140-j8mejgnjk8kiev1devu8am59bpjrne8t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "49417018140-de47k08a5jpt2norbvp2jjj7jpp3pn9j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hailride.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

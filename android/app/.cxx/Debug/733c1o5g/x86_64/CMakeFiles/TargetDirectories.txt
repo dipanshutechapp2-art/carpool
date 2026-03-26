@@ -1,0 +1,2 @@
+C:/Users/tech/Downloads/poolmate-3.0/android/app/.cxx/Debug/733c1o5g/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/tech/Downloads/poolmate-3.0/android/app/.cxx/Debug/733c1o5g/x86_64/CMakeFiles/rebuild_cache.dir

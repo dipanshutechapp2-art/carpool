@@ -1,0 +1,2 @@
+C:/Users/tech/Downloads/poolmate-3.0/android/app/.cxx/RelWithDebInfo/x26s2k46/x86/CMakeFiles/edit_cache.dir
+C:/Users/tech/Downloads/poolmate-3.0/android/app/.cxx/RelWithDebInfo/x26s2k46/x86/CMakeFiles/rebuild_cache.dir
