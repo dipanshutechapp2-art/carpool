@@ -45,4 +45,5 @@ app.*.map.json
 /android/app/release
 
 # FVM Version Cache
-.fvm/
+.fvm/firebase.json
+assets/carpooling-59fed-firebase-adminsdk-fbsvc-9a7e0fd879.json
